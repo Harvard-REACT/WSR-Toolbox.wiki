@@ -6,6 +6,9 @@ The driver requires Ubuntu 16.04 and SBC which has a mpcie slot to connect the I
 - [x] UP Squared Board (OS installation steps [here](https://github.com/up-board/up-community/wiki/Ubuntu_16.04)). Check Specs [here](https://up-shop.org/up-squared-series.html)
 - [x] Intel Apollo Lake N4200 (Same OS installation steps as above). Check specs [here](https://www.onlogic.com/epm163/)
 
+## Hardware connection
+
+
 ## Modified Driver and Firmware Setup Steps
 
 1. Prerequisites
