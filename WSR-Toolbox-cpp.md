@@ -121,66 +121,10 @@ e.g.
 python3.8 viz_traj.py --file ../debug/tx1_2021-03-04_154746_packet_dist.json
 ```
 
-## Calculate AOA profiles using Core C++ framework(needs trajectory information)
-1. Setting up time-synchronization (recommended method, not required for sample data) - TODO
-```
-```
-
-2. Setting up T265 tracking camera - TODO
-```
-```
+## Calculate AOA profiles using Core C++ framework
 
 1. To test the AOA calculation run the following:
 ```
 cd wsr_build
 ./test_wsr
-```
-
-2. To update any of the parameters, use the config_3D_SAR.json in the config directory.
-
-
-
-4. Make sure that the correct flags and parameters are set during initialization. (This requires that the 'debug' config parameter is enabled):
-```
-log [Precomp]: Important FLAGS status
-  Trajectory Type = "3D"
-  __FLAG_packet_threshold = true
-  __FLAG_debug = true
-  __FLAG_threading = true
-  __FLAG_interpolate_phase = true
-  __FLAG_sub_sample = false
-  __FLAG_normalize_profile = true
-  __FLAG_use_multiple_sub_carriers = false
-  __FLAG_use_magic_mac = false
-
-```
-
-## Compiling and using Cpython modules (WIP)
-The name of the path to sample data files is hardcoded for testing. Update it accordingly based on the your system.
-
-1. For testing the csi-reader, first run the setup.py
-```
-$ python3 setup.py build_ext --inplace
-```
-Note: sometimes if the Cpython_modules/wsr_module.cpp file is not removed the changes made in C++ modules do not take effect.
-
-### To test parsing of robot trajectory and csi data (using cpython library)
-Once the library is compiled, the csi reader function can be called using python script. To test, run the following from scripts directory. e.g
-
-```
-cd scripts
-python3.7 main.py --f ../data/3D_Helix_101_mocap_2020-03-04_102615/mocap_data_a.txt_2020-03-04_102615.txt --mocap_id 101 --parser_type optitrack
-```
-
-### Testing Trajectory data
-Go to the scripts directory
-
-1. Optitrack Mocap data
-```
-python3 main.py --f ../data/mocap_data_a.txt_2020-02-29_171359.txt --mocap_id 102 --parser_type optitrack
-```
-
-2. T265 data
-```
-python3 main.py --f ../data/mocap_data_a.txt_2020-02-29_171359.txt --parser_type t265
 ```
