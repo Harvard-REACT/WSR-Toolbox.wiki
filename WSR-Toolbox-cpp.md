@@ -1,5 +1,4 @@
-# WSR-Toolbox-cpp
-Core C++ code repo for WSR toolbox with Cython wrapper.
+This is the installation wiki for the core c++ code repo for WSR toolbox.
 
 ## Supported Environments
 
