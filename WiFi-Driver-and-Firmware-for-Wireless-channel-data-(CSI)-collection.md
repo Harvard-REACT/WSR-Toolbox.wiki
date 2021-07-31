@@ -7,7 +7,7 @@ The driver requires Ubuntu 16.04 and SBC which has a mpcie slot to connect the I
 - [x] Intel Apollo Lake N4200 (Same OS installation steps as above). Check specs [here](https://www.onlogic.com/epm163/)
 
 ## Hardware connection
-
+![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
 
 ## Modified Driver and Firmware Setup Steps
 
