@@ -8,6 +8,12 @@ The driver requires Ubuntu 16.04 and SBC which has a mpcie slot to connect the I
 ## Hardware connection example
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
 
+## CSI data format
+
+
+## Broadcasted Packet structure
+
+
 ## Modified Driver and Firmware Setup Steps
 All the instructions are available in the [WSR-WiFiDriver](https://github.com/Harvard-REACT/WSR-WifiDriver) readme
 
