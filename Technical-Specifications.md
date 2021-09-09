@@ -1,0 +1,1 @@
+![Arch](figs/system_architecture.png)
