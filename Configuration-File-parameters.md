@@ -18,7 +18,7 @@ Explains the various user-defined parameters and flags in the configuration file
 | trajectory_type | Type of robot motion (2D/3D)|2D|
 | sub_sample_channel_data |  Boolean flag to enable/disable using 50% of CSI data packets (every alternate one) for AOA computation|false|
 | antenna_position_offset | Set the offset of the antenna [x,y,z] wrt the center of the pose estimation center axis.|[x,y,z]|
-| use_packet_id |  Boolean flag to enable/disable usage of packet id for matching forward (CSI data collected by transmitting robot) and reverse packets (CSI data collected by receiving robot).| true|
+| use_packet_id |  Boolean flag to enable/disable usage of packet id for matching forward (CSI data collected by transmitting robot) and reverse packets (CSI data collected by receiving robot). Provided to support legacy data of timestamp based matching.| true|
 
 
 ## Input Data information
@@ -28,9 +28,18 @@ Explains the various user-defined parameters and flags in the configuration file
 | Paragraph   | Text        |
 
 ## Miscellaneous
-| Parameter   | Description |
+| Parameter/Flag   | Description |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| normalize_profile | Boolean flag to enable/disable profile normalization | true|
+| topN_count | Returns *Top N* strongest multipath peaks in the AOA profile that are atleast 40% of the max AOA peak. | 5 |
+| debug | Boolean flag to enable/disable debug messages in the terminal.| true |
+| peak_radius | radius around a *Top N* peak associated with the peaks grating lobes. This ignores any new candidate peak for Top N that is within such a radius.| 4 |
+| time_offset | Offset for time difference (micro seconds) on transmitting and receiving robot. Provided to support legacy data processing and will be deprecated in future. | 10e-6|
+| time_threshold | Maximum threshold of time difference (micro seconds) between forward and reverse packets during packet matching. Provided to support legacy data processing and will be deprecated in future.| 600e-6|
+
+**Note**: All other parameters or flags in the configuration file are deprecated  and will be removed from subsequent releases. Current list includes:
+```
+c, bandwidth, centerfreq_108, subCarrier, fastFlag, plotFlag, nfft, tauSteps, scnum_start, scnum_end, multple_sub_carriers, tau_min, tau_max, speedFlag, refineFlag, use_magic_mac, Magic_MAC_ID.
+```
 
 
