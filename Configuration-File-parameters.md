@@ -39,7 +39,9 @@ Explains the various user-defined parameters and flags in the configuration file
 
 **Note**: All other parameters or flags in the configuration file are deprecated  and will be removed from subsequent releases. Current list includes:
 ```
-c, bandwidth, centerfreq_108, subCarrier, fastFlag, plotFlag, nfft, tauSteps, scnum_start, scnum_end, multple_sub_carriers, tau_min, tau_max, speedFlag, refineFlag, use_magic_mac, Magic_MAC_ID.
+c, bandwidth, centerfreq_108, subCarrier, fastFlag, plotFlag, nfft, tauSteps, 
+scnum_start, scnum_end, multple_sub_carriers, tau_min, tau_max, speedFlag,
+ refineFlag, use_magic_mac, Magic_MAC_ID.
 ```
 
 
