@@ -28,6 +28,11 @@ Calculates robot displacement from a subset of poses corresponding to the WiFi s
 ### AOA profile computation
 This module uses the processed channel measurements and displacement from interpolated positions to compute AOA profile using the Bartlett estimator. The core function for the algorithm is [compute_profile_bartlett_multithrea](https://github.com/Harvard-REACT/WSR-Toolbox-cpp/blob/894a16bf67f8ed527fd457b3a778a30eb258cbae/src/WSR_Module.cpp#L420-L635) 
 
+## Functionalities
+\noindent \textbf{Channel measurement with minimal inter-robot communication.} The WSR toolbox uses phase information that can be retrieved from CSI data. To enable this capability, we also release the modified version of Intel 5300 card WiFi driver, that was first released with Linux 802.11n CSI Tool~\cite{Halperin_csitool}. The MAC ID of a robot is encoded in header of WiFi packets broadcasted from it to enable unique identification. The driver modification also allows robot $j$ to immediately auto-transmit packets when it detects a broadcasted packet from robot $i$. We note that every robot in the team needs to install the modified WiFi driver on their on-board computers to facilitate collection of CSI data. 
+
+\noindent \textbf{Estimating channel phase using minimal processing.} Computing ${F_{ij}(\phi,\theta)}$ requires accurate CSI data. However, this data is comprised of multiple subcarriers (30 are accessible on Intel 5300 card) each varying slightly in phase form the other \cite{Tse2005FundamentalsOW}. A full usage of this information would require computing and combining ${F_{ij}(\phi,\theta)}$ for each subcarrier leading to high processing overhead. Hence, we interpolate the phase across the subcarriers to reduce the utilization of multi-dimensional phase to a scalar value corresponding to the true center frequency. This also increase phase accuracy by averaging out any errors in individual subcarrier phase measurements.
+
 ## Deployment considerations
 The toolbox running on a receiving robot (or off-board) requires the CSI data for both the transmitting and receiving robot. Current setup requires
 
