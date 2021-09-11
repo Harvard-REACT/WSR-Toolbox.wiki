@@ -3,3 +3,4 @@
 We note that the displacement of the radio antenna needs to be calculated. A configuration file parameter enables updating the offset
 between center of robot body and the antenna.
 
+Additional results pertaining to AOA accuracy are available at the toolbox’s github repository page.
