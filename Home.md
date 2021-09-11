@@ -16,4 +16,3 @@ Welcome to the WSR-Toolbox wiki!
    b. [Collecting first sample]()
 
 5. [Demo Videos]()<br />
-   a. [Dynamic Rendezvous between UAV and ground robot](https://youtu.be/2HHEnRU2Jsc)<br />
