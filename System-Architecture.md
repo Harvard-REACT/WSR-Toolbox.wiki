@@ -33,9 +33,8 @@ This module uses the processed channel measurements and displacement from interp
 
 \noindent \textbf{Estimating channel phase using minimal processing.} Computing ${F_{ij}(\phi,\theta)}$ requires accurate CSI data. However, this data is comprised of multiple subcarriers (30 are accessible on Intel 5300 card) each varying slightly in phase form the other \cite{Tse2005FundamentalsOW}. A full usage of this information would require computing and combining ${F_{ij}(\phi,\theta)}$ for each subcarrier leading to high processing overhead. Hence, we interpolate the phase across the subcarriers to reduce the utilization of multi-dimensional phase to a scalar value corresponding to the true center frequency. This also increase phase accuracy by averaging out any errors in individual subcarrier phase measurements.
 
-## Deployment considerations
-The toolbox running on a receiving robot (or off-board) requires the CSI data for both the transmitting and receiving robot. Current setup requires
-
 ## Features coming soon!
+
+
 
 
