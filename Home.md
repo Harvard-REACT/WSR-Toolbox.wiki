@@ -12,5 +12,5 @@ Welcome to the WSR-Toolbox wiki!
    a. [T265 Tracking Camera](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/T265-Tracking-Camera) 
 
 4. [Deployment Considerations]()<br />
-   a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)
+   a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)<br />
    b. [Collecting first sample]()
