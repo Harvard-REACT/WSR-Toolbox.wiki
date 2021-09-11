@@ -14,3 +14,6 @@ Welcome to the WSR-Toolbox wiki!
 4. [Deployment Considerations]()<br />
    a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)<br />
    b. [Collecting first sample]()
+
+5. [Demo Videos]()<br />
+   a. [Dynamic Rendezvous between UAV and ground robot](https://youtu.be/2HHEnRU2Jsc)<br />
