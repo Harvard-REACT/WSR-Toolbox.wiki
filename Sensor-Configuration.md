@@ -1,0 +1,5 @@
+\noindent We note that our toolbox is compatible with any pose estimation sensors or framework as long as the displacement input is provided in ther required format~\cite{Qin2017VINSMonoAR,Rosinol20icra-Kimera}. The related benchmarks the performance of our toolbox with such frameworks and other commercial WiFi cards the expose CSI data~\cite{nexmon-csitoolbox} is left for future work. #move to manual.
+
+We note that the displacement of the radio antenna needs to be calculated. A configuration file parameter enables updating the offset
+between center of robot body and the antenna.
+
