@@ -4,3 +4,5 @@ We note that the displacement of the radio antenna needs to be calculated. A con
 between center of robot body and the antenna.
 
 Additional results pertaining to AOA accuracy are available at the toolbox’s github repository page.
+
+We assume that all robots j 2 Ni have known positions and can use senors like compass to align their orientation towards true North direction. For our experiments, robots j use the coordinate frame of the motion capture system. Localization Algorithm: We use a least-square
