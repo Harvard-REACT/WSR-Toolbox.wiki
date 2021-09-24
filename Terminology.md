@@ -11,10 +11,10 @@ The phase difference of the signal at the receiving robot *i* is calculated usin
 
 
 ### CFO
-As communicating robots *i* and *j* have their own WiFi modules, the signal oscillators inside them have different frequencies with some offset. This leads to time-varying phase offset in the signal phase i.e., Carrier Frequency Offset (CFO), leading to erroneous measurements of the wireless channel. We use ~\emph{Channel Reciprocity} to correct for CFO. This essentially requires pairing CSI data of WiFi packets broadcasted from robot *i* and *j* almost simultaneously.
+As communicating robots *i* and *j* have their own WiFi modules, the signal oscillators inside them have different frequencies with some offset. This leads to time-varying phase offset in the signal phase i.e., Carrier Frequency Offset (CFO), leading to erroneous measurements of the wireless channel. We use *Channel Reciprocity* to correct for CFO. This essentially requires pairing CSI data of WiFi packets broadcasted from robot *i* and *j* almost simultaneously.
 
-### Signal sub-carriers
-
+### Signal subcarriers
+A subcarrier is a sideband of a radio frequency carrier wave, which is modulated to send additional information. There is no physical difference between a carrier and a subcarrier; the "sub" implies that it has been derived from a carrier, which has been amplitude modulated by a steady signal and has a constant frequency relation to it.
 
 
 
