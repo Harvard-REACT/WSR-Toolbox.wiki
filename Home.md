@@ -14,7 +14,7 @@ Welcome to the WSR-Toolbox wiki!
 
 4. ### **Deployment Considerations**<br />
    a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)<br />
-   b. [Collecting first sample]()
+   b. [Collecting first sample](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Collecting-first-sample)
 
 5. ### **Demo Videos**
    a. [Localization]()<br />
