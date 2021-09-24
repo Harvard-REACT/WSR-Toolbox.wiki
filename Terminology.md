@@ -10,7 +10,7 @@ A wireless signal transmitted  between robots is attenuated, scattered, and refl
 The phase difference of the signal at the receiving robot *i* is calculated using the *steering vector* *a*(θ,φ,d(t)) that determines array geometry. Angles (φ (azimuth), θ (elevation)) refer to all possible pairs of candidate directions of signal transmitting neighboring robot 'j'. d(t) is the robot *i*'s displacement in R<sup>3</sup> from time t<sub>k</sub> to any time t in [t<sub>k</sub>, t<sub>l</sub>].
 
 
-### CFO
+### Carrier Frequency Offset (CFO)
 As communicating robots *i* and *j* have their own WiFi modules, the signal oscillators inside them have different frequencies with some offset. This leads to time-varying phase offset in the signal phase i.e., Carrier Frequency Offset (CFO), leading to erroneous measurements of the wireless channel. We use *Channel Reciprocity* to correct for CFO. This essentially requires pairing CSI data of WiFi packets broadcasted from robot *i* and *j* almost simultaneously.
 
 ### Signal subcarriers
