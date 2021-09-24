@@ -25,8 +25,8 @@ Welcome to the WSR-Toolbox wiki!
    b. [Computation performance results](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#performance-results)<br />
    c. [Multi-robot localization](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#localization-results)<br />
 
-7. ### **Roadmap**<br />
-   a. [WSR-1.0.0 Release](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)<br />
+7. ### **Release Roadmap**<br />
+   a. [WSR-1.0.0](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)<br />
 
 
  
