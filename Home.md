@@ -20,11 +20,13 @@ Welcome to the WSR-Toolbox wiki!
    a. [Localization]()<br />
    b. [Rendezvous](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot)
 
-6. ### **Roadmap**<br />
-   a. [WSR-1.0.0 Release](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)<br />
-
-7. ### **Experiment Results***<br />
+6. ### **Experiment Results**<br />
    a. [Relative bearing i.e. Angle-of-Arrival (AOA) accuracy]()
    b. [Computation performance results]()
    c. [Multi-robot localization]()
+
+7. ### **Roadmap**<br />
+   a. [WSR-1.0.0 Release](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)<br />
+
+
  
