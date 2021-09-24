@@ -2,6 +2,7 @@
 
 ### CFO
 
+### Signal sub-carriers
 
 ### AOA profile
 
