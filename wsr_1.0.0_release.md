@@ -1,0 +1,1 @@
+Release for wsr_1.0.0 items pending
