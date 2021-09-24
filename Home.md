@@ -16,3 +16,6 @@ Welcome to the WSR-Toolbox wiki!
    b. [Collecting first sample]()
 
 5. [Demo Videos](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos)<br />
+
+6. Roadmap<br />
+   a. [WSR-1.0.0 Release](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)<br />
