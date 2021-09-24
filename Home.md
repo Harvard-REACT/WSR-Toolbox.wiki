@@ -17,7 +17,7 @@ Welcome to the WSR-Toolbox wiki!
    b. [Collecting first sample]()
 
 5. ### **Demo Videos**
-   a. [Localization]()
+   a. [Localization]()<br />
    b. [Rendezvous](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot)
 
 6. ### **Roadmap**<br />
