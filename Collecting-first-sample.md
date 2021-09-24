@@ -1,0 +1,1 @@
+Example showing how the data pipeline can be structured to collect CSI data. For now, this requires an additional backbone communication network to fetch data from the transmitted robot to the receiving robot via SSH.
