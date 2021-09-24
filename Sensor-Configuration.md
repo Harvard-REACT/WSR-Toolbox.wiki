@@ -8,6 +8,9 @@ Additional results pertaining to AOA accuracy are available at the toolbox’s g
 We assume that all robots j 2 Ni have known positions and can use senors like compass to align their orientation towards true North direction. For our experiments, robots j use the coordinate frame of the motion capture system. Localization Algorithm: We use a least-square
 
 
+\noindent \textbf{Channel measurement with minimal inter-robot communication.} The WSR toolbox uses phase information that can be retrieved from CSI data. To enable this capability, we also release the modified version of Intel 5300 card WiFi driver, that was first released with Linux 802.11n CSI Tool~\cite{Halperin_csitool}. The MAC ID of a robot is encoded in header of WiFi packets broadcasted from it to enable unique identification. The driver modification also allows robot $j$ to immediately auto-transmit packets when it detects a broadcasted packet from robot $i$. We note that every robot in the team needs to install the modified WiFi driver on their on-board computers to facilitate collection of CSI data. 
+
+
 ### Multipath discussion
 Regarding the top N - we might get some more questions on how to determine the number of paths owing to true multipath versus noise.  This is a tough question and is one that other estimators must deal with, for example MUSIC.  Swarun do you remember how MUSIC deals with this issue?  I believe that they take the largest eigenvalues of the denominator term and assume these are the signal paths and everything else is noise. 
 
