@@ -49,7 +49,3 @@ c, bandwidth, centerfreq_108, subCarrier, fastFlag, plotFlag, nfft, tauSteps,
 scnum_start, scnum_end, multple_sub_carriers, tau_min, tau_max, speedFlag,
  refineFlag, use_magic_mac, Magic_MAC_ID.
 ```
-
-Note:
-Add explanation and discussion regarding Top N , K and alpha parameter selection in the AOA profile based on the MUSIC
-
