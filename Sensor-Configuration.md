@@ -1,10 +1,10 @@
-\noindent We note that our toolbox is compatible with any pose estimation sensors or framework as long as the displacement input is provided in ther required format~\cite{Qin2017VINSMonoAR,Rosinol20icra-Kimera}. The related benchmarks the performance of our toolbox with such frameworks and other commercial WiFi cards the expose CSI data~\cite{nexmon-csitoolbox} is left for future work. #move to manual.
+Some deployment considerations when mounting and configuring the sensors before data collection:
 
-We note that the displacement of the radio antenna needs to be calculated. A configuration file parameter enables updating the offset
-between center of robot body and the antenna.
+### WiFi driver setup 
+All the robots need to setup the [WiFi Driver](https://github.com/Harvard-REACT/WSR-WifiDriver) for data collection since the CSI data is logged on both the transmitting and receiving robot locally.
 
-Additional results pertaining to AOA accuracy are available at the toolbox’s github repository page.
+### Collecting CSI data files
+Our current formulation required pairing the forward packets (CSI data on transmitting robot) and backward packets (CSI data on the receiving robot). Since these are two separate *.dat* files stored on different robots, it is required to use a separate communication backbone network to transfer the files from all the transmitting robots to the receiving robot (e.g via ssh). The toolbox, which is running on the receiving robot can refer the file locations as mentioned in the [configuration parameters pertaining to input data information](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters#input-data-information) to read the CSI data files. Engineering solutions to transferring the CSI data files without relying on the backbone communication network are left for future work.
 
-We assume that all robots j 2 Ni have known positions and can use senors like compass to align their orientation towards true North direction. For our experiments, robots j use the coordinate frame of the motion capture system. Localization Algorithm: We use a least-square
-
- We note that every robot in the team needs to install the modified WiFi driver on their on-board computers to facilitate collection of CSI data. 
+### Collecting robot displacement information
+Our toolbox is compatible with any pose estimation sensors or framework as long as the displacement input is provided in the [required format](https://github.com/Harvard-REACT/WSR-Toolbox#input-sensor-requirements). We note that the displacement of the radio antenna mounted on the robot needs to be calculated. The configuration file parameter [antenna position offset](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters#computation) enables updating the offset between the robot's displacement sensors center and the tip of the antenna. Since the toolbox itself is not a ROS package, the displacement information needs to be stored in a [csv file](https://github.com/Harvard-REACT/WSR-Toolbox-Dataset/blob/main/Dataset-1/2D-Trajectory/LOS_Set_A/0627_2D-multi-link_A_L1/t265_rx_trajectory_2021-06-27_202550_.csv) which then can be accessed by the toolbox using the [configuration parameters pertaining to input data information](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters#input-data-information). Once ROS support is added, the toolbox can directly an internal callback function to save the pose data of a robot obtained using corresponding ROS packages.
