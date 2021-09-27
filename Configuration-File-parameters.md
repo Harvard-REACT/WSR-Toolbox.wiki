@@ -37,7 +37,8 @@ Explains the various user-defined parameters and flags in the configuration file
 | Parameter/Flag   | Description |
 | ----------- | ----------- |
 | normalize_profile | Boolean flag to enable/disable profile normalization | true|
-| topN_count | Returns *Top N* strongest multipath peaks in the AOA profile that are atleast 40% of the max AOA peak. | 5 |
+| top_N_magnitude | Minumum magnitude of a peak with respect to the top peak (in precentage) in order to be considered in top N peaks. Default = 40. Related discussion is available [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Terminology#aoa-profile) |
+| topN_count | Returns *Top N* strongest multipath peaks in the AOA profile that are atleast k% (top_N_magnitude) of the max AOA peak. | 5 |
 | debug | Boolean flag to enable/disable debug messages in the terminal.| true |
 | peak_radius | radius around a *Top N* peak associated with the peaks grating lobes. This ignores any new candidate peak for Top N that is within such a radius.| 4 |
 | time_offset | Offset for time difference (micro seconds) on transmitting and receiving robot. Provided to support legacy data processing and will be deprecated in future. | 10e-6|
