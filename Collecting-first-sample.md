@@ -15,7 +15,7 @@ sudo ./WSR-WifiDriver/setup.sh 108 HT20
 ```
 sudo ~/WSR-Toolbox-linux-80211n-csitool-supplementary/netlink/log_to_file csi.dat
 ```
-&nbsp;&nbsp;&nbsp;&nbsp; For our experiments, we remotely trigger shell scripts to run this command on the transmitting robot when the receiving robot needs to obtain relative bearing. To &nbsp;&nbsp;&nbsp;&nbsp;remotely run code that requires sudo access, the [suoders file need to be edited](https://www.maketecheasier.com/edit-sudoers-file-linux/).
+&nbsp;&nbsp;&nbsp;&nbsp; For our experiments, we remotely trigger shell scripts to run this command on the transmitting robot when the receiving robot &nbsp;&nbsp;&nbsp;&nbsp;needs to obtain relative bearing. To remotely run code that requires sudo access, the [suoders file need to be edited](https://www.maketecheasier.com/edit-sudoers-file-linux/).
 
 3. The receiving robot initiates a packet broadcast whenever it needs to get relative bearing to other robots. Start packet transmission as follows:
 ```
@@ -27,7 +27,7 @@ e.g. To send 10000 packets, each of size 29 with 1000 packets sent every 100 ms
 ```
 sudo ./linux-80211n-csitool-supplementary/injection/random_packets 100000 29 1 1000
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;The random_packets code is internally modified to broadcast packets of different lengths in a round-robin fashion so as to avoid packet contention leading to error in CSI &nbsp;&nbsp;&nbsp;&nbsp;data collected from the Intel 5300 card. The modifications to WiFi driver enables automatic re-transmission of packets from the transmitting robots. 
+&nbsp;&nbsp;&nbsp;&nbsp;The random_packets code is internally modified to broadcast packets of different lengths in a round-robin fashion so as to &nbsp;&nbsp;&nbsp;&nbsp;avoid packet contention leading to error in CSI data collected from the Intel 5300 card. The modifications to WiFi driver &nbsp;&nbsp;&nbsp;&nbsp;enables automatic re-transmission of packets from the transmitting robots. 
 
 4. The packet transmission runs for the receiving robot's short displacement between (50 - 100 cm). We use the ROS to control our robot and the pose data stored in a vector using a callback function is dumped to a csv file once the robot displacement is completed. In our experiments, we start the receiving robot from a stationary position, but the experiment pipeline can be structured so as to capture the displacement of a moving robot when the packet transmission starts like show for one instance [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot).
 
