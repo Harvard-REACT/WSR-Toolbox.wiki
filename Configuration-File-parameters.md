@@ -26,12 +26,12 @@ Explains the various user-defined parameters and flags in the configuration file
 | ----------- | ----------- |
 | input_TX_channel_csi_fn      | The CSI file collected for each of the neighboring transmitting robot. The details of the transmitting robot includes is mac_id and the location of the file. Please refer [this section](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Collecting-first-sample) for an example of how CSI data can be collected.|
 | input_trajectory_csv_fn_rx   | The csv file corresponding to the displacement information of the receiving robot. Please refer [this section](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/System-Architecture#input-data-streams) for the details on the csv file format.        |
-|output_aoa_profile_path | |
+|output_aoa_profile_path | By default, set to same as debug directory. Will be deprecated in the future.|
 | debug_dir | Directory location to save intermediate data files that can be used for debugging. Information about the intermediate files and how to visualize them is available [here](https://github.com/Harvard-REACT/WSR-Toolbox-cpp#visualization) |
 | input_trajectory_csv_fn_tx | The csv file corresponding to the displacement information of the transmitting robot ([WIP](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)) |
-|use_relative_trajectory | ([WIP](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)) |
-|input_dir | ([WIP](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)) |
-| output_dir |  ([WIP](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)) |
+|use_relative_trajectory | Use when both transmitting and receiving robots are moving. ([WIP](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/wsr_1.0.0_release)) |
+|input_dir | Used for synchronizing with robot control code |
+| output_dir |  Used for synchronizing with robot control code |
 
 ## Miscellaneous
 | Parameter/Flag   | Description |
