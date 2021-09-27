@@ -11,11 +11,33 @@ The driver requires Ubuntu 16.04 and SBC which has a mpcie slot to connect the I
 ## Hardware connection example
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
 
-## CSI data format
-
+## Data packet structure
+The structure to store information extracted from the WiFi packets and their corresponding CSI data is as follows:
+```
+struct DataPacket{
+    unsigned long timestamp_low;
+    unsigned short bfee_count;
+    unsigned int Nrx;
+    unsigned int Ntx;
+    unsigned int rssi_a; // Signal strength at antenna 1
+    unsigned int rssi_b; // Signal strength at antenna 2
+    unsigned int rssi_c; // Signal strength at antenna 3
+    char noise;
+    unsigned int agc;
+    unsigned int fake_rate_n_flags;
+    unsigned long tv_sec;  //  Default: Broadcasted packet local timestamp (seconds)
+    unsigned long tv_usec; //  Default: Broadcasted packet local timestamp (micro seconds)
+    unsigned long frame_count; // New : Broadcasted packet ID
+    double ts; // New : Broadcasted packet ID
+    std::string mac_real;
+    std::complex<double> csi[30][3];
+    double perm[3];
+};
+```
+Some of the fields in the above structure are directly extracted from the data packet information logged in the csi.dat files obtained using [log_to_file](https://github.com/Harvard-REACT/WSR-WifiDriver#on-receiving-robot), while others are calculated in the function [read_bfee_timestamp_mac](https://github.com/Harvard-REACT/WSR-Toolbox-cpp/blob/894a16bf67f8ed527fd457b3a778a30eb258cbae/src/WSR_Util.cpp#L178-L260) when parsing. This function is a modified version of the one available in [Linux 802.11n CSI Tool](http://dhalperi.github.io/linux-80211n-csitool/).
 
 ## Broadcasted Packet structure
-
+Note: Check random_packets.
 
 
 
