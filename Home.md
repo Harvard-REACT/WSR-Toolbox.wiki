@@ -10,7 +10,7 @@ Welcome to the WSR-Toolbox wiki!
    a. [Intel 5300 WiFi card](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Intel-5300-WiFi-card) 
 
 3. ### **Collecting robot displacement**<br />
-   a. [T265 Tracking Camera](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/T265-Tracking-Camera) 
+   a. T265 Tracking Camera: [[Documentation](https://github.com/IntelRealSense/librealsense/blob/master/doc/t265.md)] [[ROS Wrapper](https://github.com/IntelRealSense/realsense-ros)]
 
 4. ### **Deployment Considerations**<br />
    a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)<br />
