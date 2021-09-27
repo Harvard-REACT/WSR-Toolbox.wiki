@@ -22,7 +22,7 @@ sudo ~/WSR-Toolbox-linux-80211n-csitool-supplementary/netlink/log_to_file csi.da
 sudo ./WSR-Toolbox-linux-80211n-csitool-supplementary/injection/random_packets <total_packets to send> <packet_size> 1 <frequency>
 
 ```
-e.g. To send 10000 packets, each of size 29 with 1000 packets sent every 100 ms
+&nbsp;&nbsp;&nbsp;&nbsp;e.g. To send 10000 packets, each of size 29 with 1000 packets sent every 100 ms
 
 ```
 sudo ./linux-80211n-csitool-supplementary/injection/random_packets 100000 29 1 1000
