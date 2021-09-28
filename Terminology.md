@@ -1,4 +1,4 @@
-Users are recommended to refer our paper [*Toolbox  Release:  A  WiFi-Based  Relative  Bearing  Sensor  for  Robotics*](https://arxiv.org/abs/2109.12205) for more context about these terms.  
+Users are recommended to refer our paper [**Toolbox  Release:  A  WiFi-Based  Relative  Bearing  Sensor  for  Robotics**](https://arxiv.org/abs/2109.12205) for more context about these terms.  
 
 ### AOA profile
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/real_aoa_profile.png)
