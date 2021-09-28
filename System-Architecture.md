@@ -1,4 +1,4 @@
-This page details the technical details of the WSR toolbox components. These will be updated periodically to reflect the most recent toolbox release version. Users are recommended to first refer the 'System Architecture' section of our paper [*Toolbox  Release:  A  WiFi-Based  Relative  Bearing  Sensor  for  Robotics*](https://arxiv.org/abs/2109.12205) for an overview.  
+This page details the technical details of the WSR toolbox components. These will be updated periodically to reflect the most recent toolbox release version. Users are recommended to first refer the 'System Architecture' section of our paper [**Toolbox  Release:  A  WiFi-Based  Relative  Bearing  Sensor  for  Robotics**](https://arxiv.org/abs/2109.12205) for an overview.  
 
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/system_architecture.png) 
 
