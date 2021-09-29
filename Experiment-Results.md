@@ -2,7 +2,8 @@ This page shows results published as part of our work [**Toolbox  Release:  A  W
 
 **Note**: Internal code logic for AOA error and some bug fixes were made to improve AOA accuracy and the updated results will be updated in the paper after the first review.
 
-## Results for 2D robot Displacement
+# Relative Bearing Accuracy
+## Using 2D robot displacement
 ### AOA accuracy
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_no_rejection.png" width="400" height="350" />&nbsp;
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_estimated_displacement_no_rejection.png" width="400" height="350" />
@@ -52,12 +53,12 @@ Improvement is observed in AOA accuracy after applying outlier rejection for bot
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_with_rejection.png" width="400" height="350" />&nbsp;
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_est_disp_with_rejection.png" width="400" height="350" />
 
-### Localization results
-**Need to be updated.**
-We assume that all robots j in Ni have known positions and can use senors like compass to align their orientation towards true North direction. For our experiments, robots j use the coordinate frame of the motion capture system. 
-
-## Results for 3D robot Displacement
+## Using 3D robot Displacement
 Coming Soon!!
 
-## Performance results
+# Performance results
 1. Error plot Same as paper
+
+# Multi-robot Localization results
+**Need to be updated.**
+We assume that all robots j in Ni have known positions and can use senors like compass to align their orientation towards true North direction. For our experiments, robots j use the coordinate frame of the motion capture system. 
