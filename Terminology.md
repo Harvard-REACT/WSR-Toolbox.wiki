@@ -19,5 +19,7 @@ As communicating robots *i* and *j* have their own WiFi modules, the signal osci
 ### Signal subcarriers
 A subcarrier is a sideband of a radio frequency carrier wave, which is modulated to send additional information. There is no physical difference between a carrier and a subcarrier; the "sub" implies that it has been derived from a carrier, which has been amplitude modulated by a steady signal and has a constant frequency relation to it.
 
+### Profile Variance
+
 
 
