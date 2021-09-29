@@ -48,6 +48,7 @@ We use a profile variance threshold of 0.9; any sample with a variance greater t
  
 ### AOA accuracy after rejecting outliers using profile variance
 Improvement is observed in AOA accuracy after applying outlier rejection for both groundtruth displacement (left) and estimated displacement (right).
+
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_with_rejection.png" width="400" height="350" />&nbsp;
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_est_disp_with_rejection.png" width="400" height="350" />
 
