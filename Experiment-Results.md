@@ -1,8 +1,9 @@
 Additional results for the conducted experiments in the Toolbox paper. 
  
 ### AOA accuracy
-![aoa_accuracy_gt_no_rejection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_no_rejection.png) 
-![aoa_accuracy_estimated_displacement_no_rejection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_estimated_displacement_no_rejection.png) 
+<img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_no_rejection.png" width="550" height="500" />nbsp;
+<img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_estimated_displacement_no_rejection.png" width="550" height="500" />
+
 
 
 1. Profile variance plot<br/>
