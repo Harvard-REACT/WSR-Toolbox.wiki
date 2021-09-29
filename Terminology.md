@@ -7,6 +7,9 @@ A wireless signal transmitted  between robots is attenuated, scattered, and refl
 
 The toolbox returns the maximum magnitude peak peaks as well as the peaks corresponding to prominent multipath directions. However, multiple peaks can occur in the AOA profile due to either noise or true multipath. In practical settings there is usually a big difference between the magnitude of the multipath peaks and peaks owing to noise. Usually all multipath peaks are close to each other in magnitude -- often times even within 10%. So even if a user selects 40% of the magnitude of the max magnitude peak as the threshold to decide whether a peak in the profile corresponds to actual multipath or not and N=5 for the number of top peaks, if there is only one main path then the profile will return only one peak. This is assuming that the profile is not too noisy - which is why the toolbox uses profile variance to reject noisy profiles. This intuition roughly follows from direction-of-arrival algorithms like MUSIC that take the largest eigenvalues of the denominator term and assume these are the signal paths and everything else is noise. 
 
+### Profile Variance
+It is the variance of the AOA profile around the maximum magnitude peak. Formulation and detailed explanation can be found [here](https://arxiv.org/abs/2109.12205).
+
 ### Steering Vector
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/coordinate_frame.png) 
 
@@ -18,8 +21,6 @@ As communicating robots *i* and *j* have their own WiFi modules, the signal osci
 
 ### Signal subcarriers
 A subcarrier is a sideband of a radio frequency carrier wave, which is modulated to send additional information. There is no physical difference between a carrier and a subcarrier; the "sub" implies that it has been derived from a carrier, which has been amplitude modulated by a steady signal and has a constant frequency relation to it.
-
-### Profile Variance
 
 
 
