@@ -21,7 +21,7 @@ Welcome to the WSR-Toolbox wiki!
    b. [Rendezvous](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot)
 
 6. ### **Experiment Results**<br />
-   a. [Relative bearing (Angle-of-Arrival) accuracy](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#relative-bearing-accuracy)<br />
+   a. [Relative bearing (Angle-of-Arrival) accuracy](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#testbed-setup)<br />
    b. [Performance tradeoffs](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#performance-results)<br />
    c. [Multi-robot localization](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#multi-robot-localization-results)<br />
 
