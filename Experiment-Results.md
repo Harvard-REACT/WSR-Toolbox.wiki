@@ -2,6 +2,9 @@ This page shows results published as part of our work [**Toolbox  Release:  A  W
 
 **Note**: Internal code logic for AOA error and some bug fixes were made to improve AOA accuracy and the updated results will be updated in the paper after the first review.
 
+# Testbed Setup
+![Testbed](figs/Dataset-1.png)
+
 # Relative Bearing Accuracy
 ## Using 2D robot displacement
 ### AOA accuracy
