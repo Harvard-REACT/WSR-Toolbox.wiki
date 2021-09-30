@@ -16,14 +16,14 @@ Welcome to the WSR-Toolbox wiki!
    a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)<br />
    b. [Collecting first sample](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Collecting-first-sample)
 
-5. ### **Demo Videos**
-   a. [Localization]()<br />
-   b. [Rendezvous](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot)
-
-6. ### **Experiment Results**<br />
+5. ### **Experiment Results**<br />
    a. [Relative bearing (Angle-of-Arrival) accuracy](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Relative-Bearing-Accuracy)<br />
    b. [Performance tradeoffs](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)<br />
    c. [Multi-robot localization](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Multi-robot-localization)<br />
+
+6. ### **Demo Videos**
+   a. [Multi-robot Localization]()<br />
+   b. [Rendezvous](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot)
 
 7. ### **FAQ**<br />
    a. [Hardware related questions](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/FAQ)<br />
