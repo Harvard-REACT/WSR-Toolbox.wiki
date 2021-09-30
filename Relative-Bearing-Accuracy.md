@@ -1,7 +1,8 @@
-# Relative Bearing Accuracy
 This page shows results published as part of our work [**Toolbox  Release:  A  WiFi-Based  Relative  Bearing  Sensor  for  Robotics**](https://arxiv.org/abs/2109.12205). The accuracy of estimated relative bearing (i.e AOA) returned by our toolbox is impacted by the error in displacement estimation from an on-board inertial sensor. Following results show the obtained AOA accuracy during [our hardware experiments](https://github.com/Harvard-REACT/WSR-Toolbox-Dataset) when using both groundtruth displacement and estimated displacement (using [Intel T265 Tracking camera](https://github.com/IntelRealSense/librealsense/blob/master/doc/t265.md)). For robot displacement in 2D only azimuth AOA is considered; the [AOA profile](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Terminology#aoa-profile) is *flattened* along the elevation direction.  
 
 **Note**: Internal code logic for AOA error and some bug fixes were made to improve AOA accuracy and the updated results will be updated in the paper after the first review.
+
+The results are for default configuration. For performance using other configurations, please refer [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)
 
 ## Using 2D robot displacement
 
