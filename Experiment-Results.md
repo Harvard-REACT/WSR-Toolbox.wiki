@@ -1,13 +1,10 @@
-# Testbed Setup
+# Relative Bearing Accuracy
 This page shows results published as part of our work [**Toolbox  Release:  A  WiFi-Based  Relative  Bearing  Sensor  for  Robotics**](https://arxiv.org/abs/2109.12205). The accuracy of estimated relative bearing (i.e AOA) returned by our toolbox is impacted by the error in displacement estimation from an on-board inertial sensor. Following results show the obtained AOA accuracy during [our hardware experiments](https://github.com/Harvard-REACT/WSR-Toolbox-Dataset) when using both groundtruth displacement and estimated displacement (using [Intel T265 Tracking camera](https://github.com/IntelRealSense/librealsense/blob/master/doc/t265.md)). For robot displacement in 2D only azimuth AOA is considered; the [AOA profile](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Terminology#aoa-profile) is *flattened* along the elevation direction.  
 
 **Note**: Internal code logic for AOA error and some bug fixes were made to improve AOA accuracy and the updated results will be updated in the paper after the first review.
 
-![Testbed](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/Dataset-1.png)
-
-# Relative Bearing Accuracy
 ## Using 2D robot displacement
-### AOA accuracy
+
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_no_rejection.png" width="400" height="350" />&nbsp;
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_estimated_displacement_no_rejection.png" width="400" height="350" />
 
@@ -56,12 +53,5 @@ Improvement is observed in AOA accuracy after applying outlier rejection for bot
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_gt_with_rejection.png" width="400" height="350" />&nbsp;
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/exp_results/aoa_accuracy_est_disp_with_rejection.png" width="400" height="350" />
 
-## Using 3D robot Displacement
-Coming Soon!!
-
-# Performance results
-1. Error plot Same as paper
-
-# Multi-robot Localization results
-**Need to be updated.**
-We assume that all robots j in Ni have known positions and can use senors like compass to align their orientation towards true North direction. For our experiments, robots j use the coordinate frame of the motion capture system. 
+## Using 3D robot Displacement (move to a different page)
+Coming Soon!
