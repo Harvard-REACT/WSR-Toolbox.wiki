@@ -2,7 +2,7 @@ This page shows results published as part of our work [**Toolbox  Release:  A  W
 
 **Note**: Internal code logic for AOA error and some bug fixes were made to improve AOA accuracy and the updated results will be updated in the paper after the first review.
 
-The results are for default configuration. For performance using other configurations, please refer [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)
+**The results are for default configuration. For performance using other configurations, please refer [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)**
 
 ## Using 2D robot displacement
 
