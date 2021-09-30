@@ -4,7 +4,7 @@ Different computation configuration can be selected by varying the parameters in
 - Sub-sample: *nphi* = 360 , *ntheta* = 180, *sub_sample_channel_data* = True.
 - Low-and-Sub: *nphi* = 180 , *ntheta* = 90, *sub_sample_channel_data* = True.
 
-For results using default configuration, please refer [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Relative-Bearing-Accuracy)
+**For results using default configuration, please refer [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Relative-Bearing-Accuracy)**
 
 ## Accuracy comparison between different configuration
 
