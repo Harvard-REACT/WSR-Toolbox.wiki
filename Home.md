@@ -22,7 +22,7 @@ Welcome to the WSR-Toolbox wiki!
 
 6. ### **Experiment Results**<br />
    a. [Relative bearing (Angle-of-Arrival) accuracy](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#testbed-setup)<br />
-   b. [Performance tradeoffs](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#performance-results)<br />
+   b. [Performance tradeoffs](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)<br />
    c. [Multi-robot localization](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Experiment-Results#multi-robot-localization-results)<br />
 
 7. ### **FAQ**<br />
