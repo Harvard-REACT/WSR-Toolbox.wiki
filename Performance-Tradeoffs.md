@@ -1,4 +1,4 @@
-Different computation configuration can be selected by varying the parameters in the [config file](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters)
+These results were obtained for the data collected during our [hardware experiments](https://github.com/Harvard-REACT/WSR-Toolbox-Dataset). Different computation configurations can be selected by varying the parameters in the [config file](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters). We analyze four configurations:
 - Default: *nphi* = 360 , *ntheta* = 180, *sub_sample_channel_data* = False.
 - Low Res: *nphi* = 180 , *ntheta* = 90, *sub_sample_channel_data* = False.
 - Sub-sample: *nphi* = 360 , *ntheta* = 180, *sub_sample_channel_data* = True.
