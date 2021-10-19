@@ -33,7 +33,7 @@ The overall comparison between different configurations using laptop (baseline) 
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/performance/performance_laptop.png" width="400" 
 height="350" />&nbsp;
 
-|  Configuration  | Processed Packet count | Laptop Runtime | UP-Squared board runtime |
+|  Configuration  | Processed Packet count | Laptop Runtime (sec) | UP-Squared board runtime (sec) |
 | ----------- | ----------- | ----------- | ----------- | 
 | Default | 880 | 5.3 | N/A |
 | Low-Res | 880 | 1.33 | 3  |
