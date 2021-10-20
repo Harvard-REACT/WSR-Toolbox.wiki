@@ -13,7 +13,3 @@ We first compute the AOA of all robots online and then run the localization algo
 ### Results using [Default configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/localization/localization_using_groundtruth_displacement.png" width="400" height="350" />&nbsp;
 <img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/localization/localization_using_onboard_sensor_t265.png" width="400" height="350" />
-
-### Results using [Low-and-Sub configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)
-<img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/localization/ls_localization_using_groundtruth_displacement.png" width="400" height="350" />&nbsp;
-<img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/localization/ls_localization_using_onboard_sensor_t265.png" width="400" height="350" />
