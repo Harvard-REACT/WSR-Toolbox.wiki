@@ -28,19 +28,29 @@ The performance of *Low Res* and *Low-and-Sub* configurations can potentially im
 
 ## Runtime performance for different configurations
 
-The overall comparison between different configurations using laptop (baseline) and on-board computer (UP Squared Board) are as follows:
+The overall comparison between different configurations using a workstation and laptop (baseline) and the on-board computer (UP Squared Board) are as follows:
 
-<img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/performance/performance_laptop.png" width="400" 
-height="350" />&nbsp;
+### Computation Time (sec)
+|  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board|
+| ----------- | ----------- | ----------- | ----------- | ---------- | 
+| Default | 872 | 0.44 | 0.94 | 6.57 |
+| Low-Res | 872 | 0.14 | 0.23 |  1.65 |
+| Sub-sample | 436 | 0.23 | 0.47 | 3.20  |
+| Low-and-Sub | 436 | 0.07 | 0.12 | 0.85 |
 
-|  Configuration  | Processed Packet count | Laptop Runtime (sec) | UP-Squared board runtime (sec) |
-| ----------- | ----------- | ----------- | ----------- | 
-| Default | 880 | 5.3 | N/A |
-| Low-Res | 880 | 1.33 | 3  |
-| Sub-sample | 440 |  2.67 | 7  |
-| Low-and-Sub | 440 | 0.67 | 1.75 |
+### Memory Utilization (GB)
+|  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board |
+| ----------- | ----------- | ----------- | ----------- | ---------- | 
+| Default | 872 | 4.81 | 3.89 | 3.82 |
+| Low-Res | 872 | 2.35 | 1.43 | 1.35  |
+| Sub-sample | 436 | 3.93 | 3.01 | 2.94  |
+| Low-and-Sub | 436 | 2.12 | 1.21 | 1.13 |
 
-Due to memory constraints, some configurations cannot be run directly on the UP-squared board.
+
+Platform CPU Details:
+1. Workstation ( 64 cores )   
+2. Standard Laptop ( 8 cores, Intel Core i7 10th Gen) 
+3. UP-Squared board ( 4 cores, Intel Pentium N4200) 
 
 ## Results of 3D robot displacement using *Low-and-Sub* configuration
 Coming soon!!
