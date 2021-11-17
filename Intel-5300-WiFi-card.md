@@ -18,7 +18,7 @@ The driver requires Ubuntu 16.04 and SBC which has a mpcie or M2 slot to connect
 ![M2-NUC-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/NUC_setup.PNG)
 
 **Note**: 
-1. Use the shortest FPC cable for the connector since using a longer one can potentially lead to hardware delays causing incorrect [CFO]() cancellation.
+1. Use the shortest FPC cable for the connector since using a longer one can potentially lead to hardware delays causing incorrect [CFO](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Terminology#carrier-frequency-offset-cfo) cancellation.
 2. For Intel NUC, disable the inbuild WiFi card as it interferes with the 5300 card during to usage of same driver. It can be disabled as follows :
 ```
 ``` 
