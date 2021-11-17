@@ -4,11 +4,17 @@ The WiFi driver and supplementary tool repositories are a modified version of co
 All the instructions are available in the [WSR-WiFiDriver](https://github.com/Harvard-REACT/WSR-WifiDriver) readme.
 
 ## Hardware Requirements
-The driver requires Ubuntu 16.04 and SBC which has a mpcie slot to connect the Intel 5300 WiFi card. Currently tested on the following platforms:
+The driver requires Ubuntu 16.04 and SBC which has a mpcie or M2 slot to connect the Intel 5300 WiFi card. Currently tested on the following platforms:
 - [x] UP Squared Board (OS installation steps [here](https://github.com/up-board/up-community/wiki/Ubuntu_16.04)). Check Specs [here](https://up-shop.org/up-squared-series.html)
+- [x] Intel NUC8i3CYSN (Same OS installation steps as above). Check specs [here](https://ark.intel.com/content/www/us/en/ark/products/128503/intel-nuc-8-home-a-mini-pc-with-windows-10-nuc8i3cysn.html)
 - [x] Intel Apollo Lake N4200 (Same OS installation steps as above). Check specs [here](https://www.onlogic.com/epm163/)
 
-## Hardware connection example
+## Hardware connection example 
+### This shows hardware connection using mpcie slot applicable to UP Squared Board and Apollo Lake N4200 board.
+![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
+
+
+### This shows hardware connection using the m2 slot applicable to UP Squared board and Intel NUC.
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
 
 ## Data packet structure
