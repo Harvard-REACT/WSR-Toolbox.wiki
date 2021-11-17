@@ -28,29 +28,34 @@ The performance of *Low Res* and *Low-and-Sub* configurations can potentially im
 
 ## Runtime performance for different configurations
 
-The overall comparison between different configurations using a workstation and laptop (baseline) and the on-board computer (UP Squared Board) are as follows:
+The runtime comparison for the WSR Toolbox to calculate AOA profile, using different configurations using a workstation and laptop (baseline) and the on-board computers (UP Squared Board, Intel NUC) are as follows:
 
 ### Average Computation Time (sec)
-|  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board|
-| ----------- | ----------- | ----------- | ----------- | ---------- | 
-| Default | 872 | 0.44 | 0.94 | 6.57 |
-| Low-Res | 872 | 0.14 | 0.23 |  1.65 |
-| Sub-sample | 436 | 0.23 | 0.47 | 3.20  |
-| Low-and-Sub | 436 | 0.07 | 0.12 | 0.85 |
+|  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board| Intel NUC8i3CYSN |
+| ----------- | ----------- | ----------- | ----------- | ---------- | ---------- | 
+| Default | 872 | 0.44 | 0.94 | 6.57 | 6.1|
+| Low-Res | 872 | 0.14 | 0.23 |  1.65 | 1.16 |
+| Sub-sample | 436 | 0.23 | 0.47 | 3.20  | 2.28 |
+| Low-and-Sub | 436 | 0.07 | 0.12 | 0.85 | 0.6 |
 
 ### Average Memory Utilization (GB)
-|  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board |
-| ----------- | ----------- | ----------- | ----------- | ---------- | 
-| Default | 872 | 4.81 | 3.89 | 3.82 |
-| Low-Res | 872 | 2.35 | 1.43 | 1.35  |
-| Sub-sample | 436 | 3.93 | 3.01 | 2.94  |
-| Low-and-Sub | 436 | 2.12 | 1.21 | 1.13 |
+|  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board | Intel NUC8i3CYSN |
+| ----------- | ----------- | ----------- | ----------- | ---------- | ---------- | 
+| Default | 872 | 4.81 | 3.89 | 3.82 | 3.82 |
+| Low-Res | 872 | 2.35 | 1.43 | 1.35  | 1.35 |
+| Sub-sample | 436 | 3.93 | 3.01 | 2.94  | 3.01 |
+| Low-and-Sub | 436 | 2.12 | 1.21 | 1.13 | 1.2 |
 
-
-Platform CPU Details:
-1. Workstation ( 64 cores )   
+**Platform CPU Details**:
+1. Workstation ( 64 cores, AMD Ryzen Threadripper Pro 3995WX )   
 2. Standard Laptop ( 8 cores, Intel Core i7 10th Gen) 
-3. UP-Squared board ( 4 cores, Intel Pentium N4200) 
+3. UP-Squared board ( 4 cores, Intel Pentium N4200)
+4. Intel NUC8i3CYSN (2 cores, Intel core i3 8th Gen)
+
+**Note**: 
+1. The runtime is calculated using all the available cores and not other process running on the system.
+2. The runtime on Intel NUC for the _Default configuration_ was found to be varying within +- 1.5 sec of the reported value.
+3. The baseline systems are only used for offboard computation, while the onboard [SBCs can also collect CSI data](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Intel-5300-WiFi-card).
 
 ## Results of 3D robot displacement using *Low-and-Sub* configuration
 Coming soon!!
