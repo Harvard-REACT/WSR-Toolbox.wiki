@@ -30,7 +30,7 @@ The performance of *Low Res* and *Low-and-Sub* configurations can potentially im
 
 The overall comparison between different configurations using a workstation and laptop (baseline) and the on-board computer (UP Squared Board) are as follows:
 
-### Computation Time (sec)
+### Average Computation Time (sec)
 |  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board|
 | ----------- | ----------- | ----------- | ----------- | ---------- | 
 | Default | 872 | 0.44 | 0.94 | 6.57 |
@@ -38,7 +38,7 @@ The overall comparison between different configurations using a workstation and 
 | Sub-sample | 436 | 0.23 | 0.47 | 3.20  |
 | Low-and-Sub | 436 | 0.07 | 0.12 | 0.85 |
 
-### Memory Utilization (GB)
+### Average Memory Utilization (GB)
 |  Configuration  | Processed Packet count | Workstation | Standard Laptop | UP-Squared board |
 | ----------- | ----------- | ----------- | ----------- | ---------- | 
 | Default | 872 | 4.81 | 3.89 | 3.82 |
