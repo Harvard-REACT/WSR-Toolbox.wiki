@@ -14,8 +14,15 @@ The driver requires Ubuntu 16.04 and SBC which has a mpcie or M2 slot to connect
 ![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
 
 
-### This shows hardware connection using the m2 slot applicable to UP Squared board and Intel NUC.
-![Sample-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/sample-hardware-setup.png)
+### This shows hardware connection using the m2 slot applicable to UP Squared board and Intel NUC. It requires using a [M2 to mpcie connector](https://www.amazon.com/NGFF-Adapter-Cable-Combo-Bluetooth/dp/B07ZKNQK3G/ref=sr_1_3?keywords=M.2+%28NGFF%29+Key+B%2FM%2FB%2BM+to+Mini+PCI-E+Adapter+with+FFC+Cable&qid=1637167795&sr=8-3)
+![M2-NUC-hardware-connection](https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/NUC_setup.PNG)
+
+**Note**: 
+1. Use the shortest FPC cable for the connector since using a longer one can potentially lead to hardware delays causing incorrect [CFO]() cancellation.
+2. For Intel NUC, disable the inbuild WiFi card as it interferes with the 5300 card during to usage of same driver. It can be disabled as follows :
+```
+``` 
+3. For Intel NUC, disable Secure Boot from the BIOS; without this step, the modified WiFi driver will not be updated in the kernel.
 
 ## Data packet structure
 The structure to store information extracted from the WiFi packets and their corresponding CSI data is as follows:
