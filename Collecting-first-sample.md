@@ -36,5 +36,5 @@ sudo ./linux-80211n-csitool-supplementary/injection/random_packets 100000 29 1 1
 6. The core library running on the receiving robot can now calculate relative bearing to each of the transmitting robot by reading all the necessary input data. Refer the [code execution step in the WSR-Toolbox-cpp readme](https://github.com/Harvard-REACT/WSR-Toolbox-cpp#code-execution).
 ```
 cd wsr_build
-./test_wsr
+./test_wsr gt
 ``` 
