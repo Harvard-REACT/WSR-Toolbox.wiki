@@ -26,7 +26,7 @@ Welcome to the WSR-Toolbox wiki!
    b. [Performance tradeoffs](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Performance-Tradeoffs)<br />
    c. [Multi-robot localization](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Multi-robot-localization)<br />
 
-6. ### [**Demo Videos**](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos)
+6. ### [**Demo**](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos)
 
 7. ### **FAQ**<br />
    a. [Hardware related questions](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/FAQ)<br />
