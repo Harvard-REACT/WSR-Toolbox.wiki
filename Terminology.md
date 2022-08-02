@@ -19,6 +19,15 @@ The phase difference of the signal at the receiving robot *i* is calculated usin
 ### Carrier Frequency Offset (CFO)
 As communicating robots *i* and *j* have their own WiFi modules, the signal oscillators inside them have different frequencies with some offset. This leads to time-varying phase offset in the signal phase i.e., Carrier Frequency Offset (CFO), leading to erroneous measurements of the wireless channel. We use *Channel Reciprocity* to correct for CFO. This essentially requires pairing CSI data of WiFi packets broadcasted from robot *i* and *j* almost simultaneously.
 
+
+
+### Phase correction using forward-backward packets
+Whenever a robot broadcasts a packet (forward packets), its neighboring robots automatically reply back (backward packet) almost instantaneously. The product of these forward and backward packets allows to cancel the CFO. More details can found in our [IJRR paper](https://arxiv.org/abs/2012.04174). A schematic representation of this process is shown below.
+<p>
+<img src="https://github.com/Harvard-REACT/WSR-Toolbox/blob/main/figs/forward_backward.PNG" width=500>
+</p>
+
+
 ### Signal subcarriers
 A subcarrier is a sideband of a radio frequency carrier wave, which is modulated to send additional information. There is no physical difference between a carrier and a subcarrier; the "sub" implies that it has been derived from a carrier, which has been amplitude modulated by a steady signal and has a constant frequency relation to it.
 
