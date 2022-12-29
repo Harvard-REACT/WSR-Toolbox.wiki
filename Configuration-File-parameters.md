@@ -22,7 +22,7 @@ Explains the various user-defined parameters and flags in the configuration file
 | use_two_antennas | Boolean flag to enable/disable use of two antenna SAR formulation.| false|
 | antenna_separation |  Separation between two antennas (in meters) used to get relative channel.| 0.25|
 | scnum_start | Starting subcarrier number. For details, [refer here]().| 14|
-| scnum_end | Ending subcarrier number.| 17|
+| scnum_end | Ending subcarrier number.| 16|
 
 ## Input Data information
 | Parameter/Flag   | Description |
