@@ -18,9 +18,9 @@ Explains the various user-defined parameters and flags in the configuration file
 | sub_sample_channel_data |  Boolean flag to enable/disable using 50% of CSI data packets (every alternate one) for AOA computation|false|
 | antenna_position_offset | Set the offset of the antenna [x,y,z] wrt the center of the pose estimation center axis.|[x,y,z]|
 | use_packet_id |  Boolean flag to enable/disable usage of packet id for matching forward (CSI data collected by transmitting robot) and reverse packets (CSI data collected by receiving robot). Provided to support legacy data of timestamp based matching.| true|
-| aoa_estimator |  Select algorithm for computation of AOA profile (music or bartlett).| bartlett|
+| aoa_estimator |  Select algorithm for computation of AOA profile (bartlett).| bartlett|
 | use_two_antennas | Boolean flag to enable/disable use of two antenna SAR formulation.| false|
-| antenna_separation |  Separation between two antennas (in meters) used to get relative channel.| bartlett|
+| antenna_separation |  Separation between two antennas (in meters) used to get relative channel.| 0.25|
 | scnum_start | Starting subcarrier number. For details, [refer here]().| 14|
 | scnum_end | Ending subcarrier number.| 17|
 
