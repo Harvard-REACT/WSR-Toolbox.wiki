@@ -10,6 +10,7 @@ Welcome to the WSR-Toolbox wiki!
    a. [Terminology](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Terminology)<br />
    b. [System Architecture](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/System-Architecture)<br />
    c. [Configuration file parameters](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters)<br />
+   d. [Angle-of-Arrival profile representations (Coming soon)]()
    
 2. ### **Collecting Channel State Information from WiFi cards**<br />
    a. [Intel 5300 WiFi card](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Intel-5300-WiFi-card) 
@@ -19,7 +20,8 @@ Welcome to the WSR-Toolbox wiki!
 
 4. ### **Deployment Considerations**<br />
    a. [Sensor configuration](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Sensor-Configuration)<br />
-   b. [Collecting first sample](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Collecting-first-sample)
+   b. [Collecting first sample using a single antenna method](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Collecting-first-sample-using-a-single-antenna-method)<br />
+   c. [Collecting first sample using two antenna method (coming soon)]()
 
 5. ### **Experiment Results**<br />
    a. [Relative bearing (Angle-of-Arrival) accuracy](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Relative-Bearing-Accuracy)<br />
