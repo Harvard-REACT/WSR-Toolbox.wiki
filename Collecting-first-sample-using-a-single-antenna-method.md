@@ -36,11 +36,14 @@ sudo ./linux-80211n-csitool-supplementary/injection/random_packets 100000 59 1 1
 
 &nbsp;&nbsp;&nbsp;&nbsp;The random_packets code is internally modified to broadcast packets of different lengths in a round-robin fashion so as to &nbsp;&nbsp;&nbsp;&nbsp;avoid packet contention leading to error in CSI data collected from the Intel 5300 card. The modifications to WiFi driver &nbsp;&nbsp;&nbsp;&nbsp;enables automatic re-transmission of packets from the transmitting robots. 
 
-4. The packet transmission runs for the receiving robot's short displacement between (50 - 100 cm). We use the ROS to control our robot and the pose data stored in a vector using a callback function is dumped to a csv file once the robot displacement is completed. In our experiments, we start the receiving robot from a stationary position, but the experiment pipeline can be structured so as to capture the displacement of a moving robot when the packet transmission starts like show for one instance [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot).
+### 4. The packet transmission runs for the receiving robot's short displacement between (50 - 100 cm). 
+We use the ROS to control our robot and the pose data stored in a vector using a callback function is dumped to a csv file once the robot displacement is completed. In our experiments, we start the receiving robot from a stationary position, but the experiment pipeline can be structured so as to capture the displacement of a moving robot when the packet transmission starts like show for one instance [here](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Demo-videos#dynamic-rendezvous-between-uav-and-ground-robot).
 
-5. Fetch the logged *.dat* files logged on the transmitting robot to the receiving robot (over SSH). The location of the input files need to be updated in the [configuration file parameters](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters#input-data-information).
+### 5. Fetch the logged *.dat* files logged on the transmitting robot to the receiving robot (over SSH). 
+The location of the input files need to be updated in the [configuration file parameters](https://github.com/Harvard-REACT/WSR-Toolbox/wiki/Configuration-File-parameters#input-data-information).
 
-6. The core library running on the receiving robot can now calculate relative bearing to each of the transmitting robot by reading all the necessary input data. Refer the [code execution step in the WSR-Toolbox-cpp readme](https://github.com/Harvard-REACT/WSR-Toolbox-cpp#code-execution).
+### 6. The core library running on the receiving robot can now calculate relative bearing to each of the transmitting robot by reading all the necessary input data. 
+Refer the [code execution step in the WSR-Toolbox-cpp readme](https://github.com/Harvard-REACT/WSR-Toolbox-cpp#code-execution).
 ```
 cd wsr_build
 ./test_wsr gt
